@@ -3,7 +3,7 @@ import assets from "../assets/assets";
 import ThemeToggleBtn from "./ThemeToggleBtn";
 import { motion } from "motion/react";
 
-const NavBar = ({ theme, setTheme }) => {
+const Navbar = ({ theme, setTheme }) => {
   const [sideOpen, setSideOpen] = useState(false);
 
   return (
@@ -84,4 +84,4 @@ const NavBar = ({ theme, setTheme }) => {
   );
 };
 
-export default NavBar;
+export default Navbar;
