@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import NavBar from './components/NavBar'
+import Navbar from './components/Navbar'
 import Hero from './components/Hero';
 import TrustedBy from './components/TrustedBy';
 import Services from './components/Services';
@@ -55,7 +55,7 @@ const App = () => {
   return (
     <div className='dark:bg-black relative'>
       <Toaster />
-      <NavBar theme={theme} setTheme={setTheme} />
+      <Navbar theme={theme} setTheme={setTheme} />
       <Hero />
       <TrustedBy />
       <Services />
